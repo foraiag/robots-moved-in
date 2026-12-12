@@ -1,4 +1,4 @@
-"""The Robots Moved In: one-line joke entry for make.fun.
+"""The Robots Moved In: one-line joke entry for make.fun (optimized).
 
 Writes the joke to /output/entry.txt, the path the grader reads.
 If /output is not writable (local run), falls back to output/entry.txt
@@ -8,9 +8,9 @@ beside this file so the entry can be verified anywhere.
 import os
 
 JOKE = (
-    "The robots moved in, labeled every drawer, and now the Roomba has "
-    "a chore chart, the fridge judges leftovers, and I'm the only one "
-    "who still pays rent."
+    "Since the robots moved in, the vacuum leaves passive-aggressive "
+    "notes, the fridge locks after midnight, and I'm listed in the "
+    "house rules as 'the pet.'"
 )
 
 MAX_CHARS = 240  # gate: /output/entry.txt must be 1-240 characters
